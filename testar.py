@@ -1,12 +1,3 @@
-#random gera formulas com sinais e variaveis sorteados
-#a semente fixa permite repetir os mesmos testes quando algo falha
-#assert interrompe o teste se algum resultado estiver errado
-#na comparacao principal, a formula aparece junto com o erro
-#primeiro comparamos as respostas dos dois resolvedores
-#depois conferimos ida e volta com o verificador e o avaliador da formula
-#product monta um caso impossivel para garantir um teste insatisfativel
-#tambem testamos a volta com auxiliar e a leitura do arquivo json
-
 import random
 from itertools import product
 
@@ -14,7 +5,6 @@ from trabalho import (
     avaliarFormula, carregarInstancia, ida, reduzir, resolverDominante, resolverSat,
     verificar, volta,
 )
-
 
 def gerarFormula(gerador):
     n = gerador.choice((3, 4))

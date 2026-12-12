@@ -1,16 +1,5 @@
-#json le a formula do arquivo; itertools percorre as possibilidades nos testes
-#validar a formula evita clausulas fora do formato pedido
-#cada variavel vira um triangulo: positivo, negativo e auxiliar
-#cada clausula vira um vertice ligado aos seus tres literais; o limite e n
-#verificar confere o limite e se todos os vertices foram dominados
-#avaliar a formula confere as atribuicoes sem depender da reducao
-#ida escolhe um literal verdadeiro em cada triangulo
-#volta usa o vertice escolhido; se for auxiliar, deixa a variavel falsa
-#os dois resolvedores tentam todas as opcoes, por isso usamos instancias pequenas
-
 import json
 from itertools import combinations, product
-
 
 def validarFormula(n, clausulas):
     if type(n) is not int or n < 0:
