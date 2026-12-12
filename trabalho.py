@@ -1,3 +1,8 @@
+# Integrantes:
+# Felipe Lima Nogueira - 202335006
+# Ian Nakamura Okano Preste - 202335038
+# Igor Rocha Matos - 202335041
+
 import json
 from itertools import combinations, product
 
